@@ -1,4 +1,4 @@
-## BlackDuck | Open Hub
+## [BlackDuck | Open Hub](https://www.openhub.net/)
 * [Dart](https://dart.dev/community)
 * [KDE](https://forum.kde.org/)
 ## GitHub Wiki
