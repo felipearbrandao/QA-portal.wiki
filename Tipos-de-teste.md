@@ -1,7 +1,5 @@
 # Tipos de teste
 
-## Testes para requisitos funcionais 
-
 ## Fases de teste
 
 Os testes utilizados no sistema foram divididos em cinco fases:
@@ -16,16 +14,19 @@ As fases podem ser melhor visualizadas no diagrama a seguir:
 
 [[https://github.com/ShakaWaka/QA-portal/blob/master/phases_test.png]]
 
+***
 ### Teste unitário
 
 Processo de testar individualmente um componente ou módulo de software. É geralmente feito pelo programador e não pelos testadores, visto que requer conhecimento detalhado do design interno do programa e de código. Para isolar os problemas que podem aparecer, cada caso de teste deve ser testado independentemente.
 
 A unidade é a menor parte que pode ser testado do software. O teste possui geralmente poucas entradas e somente uma saída.
 
+***
 ### Teste de integração
 
 É o processo de teste de software no qual módulos ou componentes individuais do sistema são combinados e testados como um grupo. Esse tipo de teste é conduzido para avaliar a conformidade do sistema com o que foi especificado nos requisitos funcionais do plano de desenvolvimento. Geralmente ocorre após realizados os testes unitários e antes dos testes de aceitação. Um teste de integração tem como entrada módulos ou componentes que passaram por testes unitários, agrupa os mesmos em módulos maiores, e entrega como saída um sistema integrado pronto para ser testado.
 
+***
 ### Teste de fumaça
 
 É o teste responsável por verificar que não existe nenhum tipo de defeito em alguma função critica ao funcionamento do sistema o que impossibilitaria que o time de teste testasse a aplicação em detalhes.
@@ -36,6 +37,7 @@ Esse tipo de teste deve ser realizado em cada etapa de build que não falhou, vi
 
 O teste de fumaça é a ultima etapa antes que o build do software entre na fase de sistema.
 
+***
 ### Teste de sistema
 
 Todo o sistema é testado de acordo com o que foi descrito nos requisitos. É um tipo de teste caixa-preta baseado nas especificações dos requisitos gerais e cobre toda as partes combinadas do sistema.
@@ -48,6 +50,7 @@ Dentro dos testes de sistema, especialmente os seguintes tipos de teste devem se
 
 * **Teste de regressão** - Verifica que modificações feitas ao longo do processo de desenvolvimento não causaram novos bugs. Também garante que bugs antigos não voltem a aparecer com o tempo. 
 
+***
 ### Teste de aceitação
 
 É um teste realizado pelo cliente e verifica se o fluxo fim a fim do sistema está de acordo ou não com os requisitos de negócio e também se está de acordo com a necessidades do usuário final. O cliente só aceita o software quando todas as funcionalidades estão funcionando como esperado.
