@@ -53,6 +53,23 @@ Dentro dos testes de sistema, especialmente os seguintes tipos de teste devem se
 ***
 ### Teste de aceitação
 
-É um teste realizado pelo cliente e verifica se o fluxo fim a fim do sistema está de acordo ou não com os requisitos de negócio e também se está de acordo com a necessidades do usuário final. O cliente só aceita o software quando todas as funcionalidades estão funcionando como esperado.
+É a ultima etapa no processo de teste, após o qual o software vai para produção. Verifica se o fluxo fim a fim do sistema está de acordo ou não com os requisitos de negócio e também se está de acordo com a necessidades do usuário final. O teste só é validado quando todas as funcionalidades estão funcionando como esperado.
 
-É a ultima etapa no processo de teste, após o qual o software vai para produção.
+Os testes de aceitação podem ser realizados de duas maneiras:
+
+1.  Testes internos
+
+* **Alpha teste** 
+
+É realizado por membros da organização que desenvolveu o software mas não estão diretamente envolvidos no projeto(desenvolvimento ou testes). Geralmente membros do time de produto, vendas ou atendimento ao consumidor
+
+2. Testes externos
+
+* **Teste de consumidor**
+
+Realizado pelos consumidores da organização que desenvolveu o software. Ocorre no caso em que o software não pertence à organização que o desenvolveu.
+
+* **Beta teste (Teste de aceitação do usuários)**
+
+Realizado pelos usuários finais do sistema. Podem ser consumidores ou consumidores dos consumidores.
+
