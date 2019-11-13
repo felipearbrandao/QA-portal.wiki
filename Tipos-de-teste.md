@@ -20,7 +20,7 @@ As fases podem ser melhor visualizadas no diagrama a seguir:
 
 É o teste responsável por verificar que não existe nenhum tipo de defeito em alguma função critica ao funcionamento do sistema o que impossibilitaria que o time de teste testasse a aplicação em detalhes.
 
-Caso seja verificado que alguma funcionalidade crítica esteja com problemas no estágio inicial de desenvolvimento, então a versão produzida pode ser rejeitada pelo time de teste e informar o ocorrido ao time desenvolvimento.
+Caso seja verificado que alguma funcionalidade crítica esteja com problemas no estágio inicial de desenvolvimento, então a versão de produção pode ser rejeitada pelo time de teste e informar o ocorrido ao time desenvolvimento.
 
 ### Teste unitário
 
