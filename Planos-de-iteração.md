@@ -2,4 +2,4 @@
 
 ## Mês Ano
 * [Plano de iteração exemplo](https://github.com/microsoft/vscode/issues/83930)
-* [Checklist exemplo](https://github.com/microsoft/vscode/issues/83503)
+* [Conclusão exemplo](https://github.com/microsoft/vscode/issues/83503)
