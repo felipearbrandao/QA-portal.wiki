@@ -6,9 +6,9 @@
 
 Os testes utilizados no sistema foram divididos em cinco fases:
 
-* **Teste de fumaça**
 * **Testes unitários**
 * **Testes de integração**
+* **Teste de fumaça**
 * **Teste de sistema**
 * **Teste de aceitação**
 
