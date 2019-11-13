@@ -2,4 +2,4 @@
 
 ## Mês Ano
 * [Plano de iteração](exemplo)
-* [Resultados](exemplo)
+* [Checklist](exemplo)
