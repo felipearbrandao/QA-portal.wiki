@@ -10,6 +10,6 @@ O linter já deve estar instalado pois deve estar presente como dependência do 
 
 O ESLint pode ser configurado [manualmente](https://eslint.org/docs/user-guide/configuring), mas recomenda-se usar apenas as configurações do AirBnB.
 
-Para rodar o ESLint basta usar o comando:
+Com isso, para checar se há algo fora do padrão basta usar o comando:
 
 npm run lint
