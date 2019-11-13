@@ -44,9 +44,9 @@ A sintaxe básica de um teste utilizando Jest é a seguinte:
   `código de teste`  
 });  
 
-Um exemplo básico de teste pode ser visto na imagem a seguir:
+Um exemplo básico de teste pode ser visto na imagem a seguir, onde a função da direita representa a função a ser testada e o da esquerda a função de teste em si.
 
-
+[[https://github.com/ShakaWaka/QA-portal/blob/master/jest_test.png]]
 
 Os testes são feitos utilizando os chamados `Matchers`. Existem diversos tipos de Matchers no Jest, a lista completa pode ser encontrado em: https://jestjs.io/docs/en/expect. Em seguida, serão dados alguns exemplos de uso dos Matchers:
 
