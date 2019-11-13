@@ -120,3 +120,4 @@ Assim como no Jest, os testes utilizam-se de assertivas. Porém, no Mocha, não 
 * [better-assert](https://github.com/tj/better-assert)
 * [unexpected](https://unexpected.js.org/)
 
+Para o uso do [chai](https://www.chaijs.com/), existem vários tipos de estilos de assertivas que podem ser utilizados, de acordo com a necessidade. Uma documentação detalhada desses estilos pode ser encontrada no seguinte link: https://www.chaijs.com/guide/styles/#assert
