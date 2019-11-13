@@ -26,6 +26,8 @@ Caso seja verificado que alguma funcionalidade crítica esteja com problemas no 
 
 Processo de testar individualmente um componente ou módulo de software. É geralmente feito pelo programador e não pelos testadores, visto que requer conhecimento detalhado do design interno do programa e de código. Para isolar os problemas que podem aparecer, cada caso de teste deve ser testado independentemente.
 
+A unidade é a menor parte que pode ser testado do software. O teste possui geralmente poucas entradas e somente uma saída.
+
 ### Teste de integração
 
 É o processo de teste de software no qual módulos ou componentes individuais do sistema são combinados e testados como um grupo. Esse tipo de teste é conduzido para avaliar a conformidade do sistema com o que foi especificado nos requisitos funcionais do plano de desenvolvimento. Geralmente ocorre após realizados os testes unitários e antes dos testes de aceitação. Um teste de integração tem como entrada módulos ou componentes que passaram por testes unitários, agrupa os mesmos em módulos maiores, e entrega como saída um sistema integrado pronto para ser testado.
