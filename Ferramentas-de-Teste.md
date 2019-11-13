@@ -44,6 +44,16 @@ A sintaxe básica de um teste utilizando Jest é a seguinte:
 
 [[https://github.com/ShakaWaka/QA-portal/blob/master/jest_test.png]]
 
+Para rodar os testes desenvolvidos basta adicionar o seguinte script ao arquivo `package.json`:
+
+>"scripts": {  
+    "test": "jest"  
+}
+
+e executar o seguinte comando no terminal:
+
+`yarn test` ou `npm run test``
+
 Os testes são feitos utilizando os chamados `Matchers`. Existem diversos tipos de Matchers no Jest, a lista completa pode ser encontrado em: https://jestjs.io/docs/en/expect. Em seguida, serão dados alguns exemplos de uso dos Matchers:
 
 * **Números**
@@ -91,6 +101,16 @@ A sintaxe padrão de um teste utilizando Mocha é a seguinte:
 É importante ressaltar que o nome do teste deve conter uma afirmação imperativa, contendo o que exatamente se deseja obter com aquele teste. Um exemplo básico de teste pode ser visto na imagem a seguir:
 
 [[https://github.com/ShakaWaka/QA-portal/blob/master/mocha_test.png]]
+
+Para rodar os testes desenvolvidos basta adicionar o seguinte script ao arquivo `package.json`:
+
+>"scripts": {  
+    "test": "mocha"  
+}
+
+e executar o seguinte comando no terminal:
+
+`yarn test` ou `npm run test``
 
 Assim como no Jest, os testes utilizam-se de assertivas. Porém, no Mocha, não existe uma biblioteca padrão, ou seja, várias podem ser utilizadas de acordo com a preferências. Algumas das mais populares são:
 
