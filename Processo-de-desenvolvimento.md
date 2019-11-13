@@ -27,4 +27,4 @@ TODO testes
 Antes de publicar a release é preciso checar se tudo está de acordo. Para isso,
 deve ser usada uma checklist [(exemplo VS Code)](https://github.com/Microsoft/vscode/wiki/Running-the-Endgame) que defina os procedimentos a serem adotados na checagem.
 
-Conforme a checklist, os testes (ver página de [Testes](https://github.com/ShakaWaka/QA-portal/wiki/Tipos-de-teste)) devem ser executados de acordo com o plano de testes.
+Conforme a checklist, os testes (ver página de [Testes](https://github.com/ShakaWaka/QA-portal/wiki/Testes)) devem ser executados de acordo com o plano de testes.
