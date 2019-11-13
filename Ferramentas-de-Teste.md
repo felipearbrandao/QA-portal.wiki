@@ -10,7 +10,7 @@ Existem diversas ferramentas disponíveis atualmente que atendem as necessidades
 * [Nightwatch](https://nightwatchjs.org/)
 * [Protactor](https://www.protractortest.org/#/)
 
-Cada uma dessas ferramentas possuem pró e contras, e podem ser utilizados de acordo a necessidade do projeto. No nosso projeto, será descrito o uso da ferramenta [Jest](https://jestjs.io/).
+Cada uma dessas ferramentas possuem pró e contras, e podem ser utilizados de acordo a necessidade do projeto. No nosso projeto, será descrito o uso das ferramentas [Jest](https://jestjs.io/) e [Mocha](https://mochajs.org/).
 
 ***
 ## Documentação de uso Jest
@@ -63,3 +63,21 @@ expect(z).toBeDefined();
 expect(z).not.toBeUndefined();  
 expect(z).not.toBeTruthy();  
 expect(z).toBeFalsy();  
+
+***
+## Documentação de uso Mocha
+
+Mocha é um framework de testes para JavaScript com diversas funcionalidades que pode rodar com Node.js ou no navegador, tornando testes assíncronos simples. Os testes rodam sequencialmente, permitindo relatórios flexíveis e acurados enquanto mapeia exceções para os devidos casos de teste.
+
+A **documentação completa** do Mocha pode ser encontrado no seguinte link: https://mochajs.org/api/mocha.js.html
+
+### Instalação
+
+Para instalar o Mocha, é necessário um dos dois gerenciados de pacotes mais populares da linguages JavaScript, `npm` ou `yarn`. Feita a instalação de um desses gerenciadores, basta rodar um dos comandos na pasta do projeto:
+
+`yarn add --dev mocha`
+
+Ou
+
+`npm install --save-dev mocha`
+
