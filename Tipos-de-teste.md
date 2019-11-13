@@ -14,7 +14,7 @@ Os testes utilizados no sistema foram divididos em cinco fases:
 
 As fases podem ser melhor visualizadas no diagrama a seguir:
 
-[[https://github.com/ShakaWaka/QA-portal/blob/master/test_phases.png]]
+[[https://github.com/ShakaWaka/QA-portal/blob/master/phases_test.png]]
 
 ### Teste unitário
 
