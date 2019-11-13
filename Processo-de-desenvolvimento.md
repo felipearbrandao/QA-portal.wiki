@@ -1,0 +1,15 @@
+## Planejamento
+
+O trabalho é planejado através planos de iterações mensais, que definem marcos a serem cumpridos no projeto. Esses planos de iterações são desenvolvidos com base no Roadmap do projeto, que é um documento acordado com os stakeholders que define em alto nível objetivos a serem atingidos no semestre. Mais detalhes podem ser encontrados na página de [Planejamento](https://github.com/ShakaWaka/QA-portal/wiki/Planejamento) da wiki.
+
+## Iteração
+
+Em um plano de iteração são alocados recursos e pessoal para que os marcos dispostos sejam cumpridos. Desse modo, elementos podem ser dados menos ou mais prioridade de acordo com sua importância.
+
+O trabalho em uma iteração é dividido em quatro segmentos semanais:
+
+* Semana 1: monitorar resultados da release anterior, tratar problemas que possam ter passado despercebidos e no final planejar a próxima iteração de acordo com o que aconteceu.
+
+* Semana 2 e 3: trabalho normal de acordo com o plano de iteração
+
+* Semana 4: verificar se trabalho realizado está de acordo com padrões de qualidade, verificar testes de aceitação de acordo com plano de testes e no final publicar release.
