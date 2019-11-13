@@ -40,6 +40,14 @@ O teste de fumaça é a ultima etapa antes que o build do software entre na fase
 
 Todo o sistema é testado de acordo com o que foi descrito nos requisitos. É um tipo de teste caixa-preta baseado nas especificações dos requisitos gerais e cobre toda as partes combinadas do sistema.
 
+Dentro dos testes de sistema, especialmente os seguintes tipos de teste devem ser testados:
+
+* **Teste de usabilidade** - Foca principalmente na facilidade do usuário de utilizar a aplicação, flexibilidade de gestão de controles e habilidade do sistema de atingir seus objetivos.
+
+* **Teste de carga** - Necessário para verificar que o sistema funcionará com cargas de trabalho reais.
+
+* **Teste de regressão** - Verifica que modificações feitas ao longo do processo de desenvolvimento não causaram novos bugs. Também garante que bugs antigos não voltem a aparecer com o tempo. 
+
 ### Teste de aceitação
 
 É um teste realizado pelo cliente e verifica se o fluxo fim a fim do sistema está de acordo ou não com os requisitos de negócio e também se está de acordo com a necessidades do usuário final. O cliente só aceita o software quando todas as funcionalidades estão funcionando como esperado.
