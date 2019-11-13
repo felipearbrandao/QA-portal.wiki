@@ -26,6 +26,8 @@ Sempre que tiver dúvidas sobre algo, procure na wiki ou peça nos canais de com
 Durante o desenvolvimento, é essencial a realização de testes para garantir o controle da qualidade. Verifique a [página sobre testes](https://github.com/ShakaWaka/QA-portal/wiki/Tipos-de-teste) para entender melhor sobre
 os tipos de testes a serem realizados.
 
+Verifique a [página correspondente](https://github.com/ShakaWaka/QA-portal/wiki/Ferramentas-de-Teste) na wiki para entender melhor as ferramentas de testes a serem utilizadas.
+
 Caso alguma mudança sua faça com que um teste falhe, você precisa investigar o que aconteceu e consertar o que estiver errado antes de proceder.
 
 ## Foco em qualidade
