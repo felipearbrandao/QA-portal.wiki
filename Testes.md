@@ -23,10 +23,14 @@ Processo de testar individualmente um componente ou módulo de software. É gera
 
 A unidade é a menor parte que pode ser testado do software. O teste possui geralmente poucas entradas e somente uma saída.
 
+Para mais informações sobre testes unitários, verificar http://softwaretestingfundamentals.com/unit-testing/.
+
 ***
 ### Teste de integração
 
 É o processo de teste de software no qual módulos ou componentes individuais do sistema são combinados e testados como um grupo. Esse tipo de teste é conduzido para avaliar a conformidade do sistema com o que foi especificado nos requisitos funcionais do plano de desenvolvimento. Geralmente ocorre após realizados os testes unitários e antes dos testes de aceitação. Um teste de integração tem como entrada módulos ou componentes que passaram por testes unitários, agrupa os mesmos em módulos maiores, e entrega como saída um sistema integrado pronto para ser testado.
+
+Para mais informações sobre testes de integração, verificar http://softwaretestingfundamentals.com/integration-testing/.
 
 ***
 ### Teste de fumaça
@@ -38,6 +42,8 @@ Caso seja verificado que alguma funcionalidade crítica esteja com problemas no 
 Esse tipo de teste deve ser realizado em cada etapa de build que não falhou, visto que ajuda a detectar defeitos em estágios iniciais.
 
 O teste de fumaça é a ultima etapa antes que o build do software entre na fase de sistema.
+
+Para mais informações sobre testes de fumaça, verificar http://softwaretestingfundamentals.com/smoke-testing/.
 
 ***
 ### Teste de sistema
@@ -51,6 +57,8 @@ Dentro dos testes de sistema, especialmente os seguintes tipos de teste devem se
 * **Teste de carga** - Necessário para verificar que o sistema funcionará com cargas de trabalho reais.
 
 * **Teste de regressão** - Verifica que modificações feitas ao longo do processo de desenvolvimento não causaram novos bugs. Também garante que bugs antigos não voltem a aparecer com o tempo. 
+
+Para mais informações sobre testes de sistema, verificar http://softwaretestingfundamentals.com/system-testing/.
 
 ***
 ### Teste de aceitação
@@ -75,3 +83,4 @@ Realizado pelos consumidores da organização que desenvolveu o software. Ocorre
 
 Realizado pelos usuários finais do sistema. Podem ser consumidores ou consumidores dos consumidores.
 
+Para mais informações sobre testes de aceitação, verificar http://softwaretestingfundamentals.com/acceptance-testing/.
