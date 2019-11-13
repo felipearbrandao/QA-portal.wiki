@@ -22,5 +22,8 @@ tudo está de acordo.
 
 Desse modo a idéia é que, ao final de uma iteração, o conteúdo do plano
 de iteração resulte em uma melhoria incremental e entregável no produto.
+Além disso, ao final de uma iteração deve ser desenvolvido um artefato
+descrevendo como o processo de release ocorreu e o que aconteceu
+durante o processo [(exemplo VS Code)](https://github.com/microsoft/vscode/issues/83503).
 
 TODO foco em qualidade
