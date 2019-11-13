@@ -32,6 +32,10 @@ A unidade é a menor parte que pode ser testado do software. O teste possui gera
 
 Caso seja verificado que alguma funcionalidade crítica esteja com problemas no estágio inicial de desenvolvimento, então a versão de produção pode ser rejeitada pelo time de teste e informar o ocorrido ao time desenvolvimento.
 
+Esse tipo de teste deve ser realizado em cada etapa de build que não falhou, visto que ajuda a detectar defeitos em estágios iniciais.
+
+O teste de fumaça é a ultima etapa antes que o build do software entre na fase de sistema.
+
 ### Teste de sistema
 
 Todo o sistema é testado de acordo com o que foi descrito nos requisitos. É um tipo de teste caixa-preta baseado nas especificações dos requisitos gerais e cobre toda as partes combinadas do sistema.
