@@ -20,7 +20,11 @@ Consiste em executar itens de trabalho conforme dispostos no plano de iteração
 
 TODO quali trab semanal
 
-TODO testes
+* **Metodologia dos testes**
+
+Para desenvolvimento dos testes, será utilizada a metodologia de `Desenvolvimento Orientado a Testes`, com ciclo demonstrado no diagrama a seguir: 
+
+[[https://github.com/ShakaWaka/QA-portal/blob/master/TDD_1.jpg]]
 
 ## Publicação da release
 
