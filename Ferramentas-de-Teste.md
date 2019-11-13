@@ -1,1 +1,65 @@
 # Ferramentas de teste
+
+## Ferramentas disponíveis
+
+Existem diversas ferramentas disponíveis atualmente que atendem as necessidades para dar suporte aos testes desenvolvidos. Algumas delas são:
+
+* [Jest](https://jestjs.io/)
+* [Mocha](https://mochajs.org/)
+* [Jasmine](https://jasmine.github.io/index.html)
+* [Nightwatch](https://nightwatchjs.org/)
+* [Protactor](https://www.protractortest.org/#/)
+
+Cada uma dessas ferramentas possuem pró e contras, e podem ser utilizados de acordo a necessidade do projeto. No nosso projeto, será descrito o uso da ferramenta [Jest](https://jestjs.io/).
+
+***
+## Documentação de uso Jest
+
+Jest é um framework de teste para a linguagem JavaScript que tem como foco simplicidade. Funciona em projetos que utilizem: Babel, TypeScript, Node, React, Angular, Vue entre outros. 
+
+Algumas das razões de escolha para utilização do Jest:
+
+* Cobertura de código - Não necessita de configuração adicional para gerar relatório de cobertura.
+* Rápido e seguro - Testes podem ser rodados em paralelo e possuem um único estado global.
+* Mocking fácil - Simplifica o processo de mocking de objetos importados.
+* Exceções bem descritivas - torna fácil verificar o motivo de falha do teste.
+
+A **documentação completa** do Jest pode ser encontrado no seguinte link: https://jestjs.io/docs/en/getting-started
+
+### Instalação
+
+Para instalar o Jest, é necessário um dos dois gerenciados de pacotes mais populares da linguages JavaScript, `npm` ou `yarn`. Feita a instalação de um desses gerenciadores, basta rodar um dos comandos na pasta do projeto:
+
+`yarn add --dev jest`
+
+Ou
+
+`npm install --save-dev jest`
+
+### Utilização
+
+A sintaxe básica de um teste utilizando Jest é a seguinte:
+
+
+Os testes são feitos utilizando os chamados `Matchers`. Existem diversos tipos de Matchers no Jest, a lista completa pode ser encontrado em: https://jestjs.io/docs/en/expect. Em seguida, serão dados alguns exemplos de uso dos Matchers:
+
+* **Números**
+
+> const value = 2 + 2;  
+expect(value).toBeGreaterThan(3);  
+expect(value).toBeGreaterThanOrEqual(3.5);  
+expect(value).toBeLessThan(5);  
+expect(value).toBeLessThanOrEqual(4.5);  
+
+* **Strings** - Geralmente testadas utilizando [expressões regulares](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions)
+
+> expect('Christoph').toMatch(/stop/);
+
+* **Veracidade**
+
+> const z = 0;  
+expect(z).not.toBeNull();  
+expect(z).toBeDefined();  
+expect(z).not.toBeUndefined();  
+expect(z).not.toBeTruthy();  
+expect(z).toBeFalsy();  
