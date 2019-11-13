@@ -1,5 +1,3 @@
-# PLANEJAMENTO
-
 ## Plano de desenvolvimento
 
 O projeto possui um Roadmap [(exemplo VS Code)](https://github.com/microsoft/vscode/wiki/Roadmap)
