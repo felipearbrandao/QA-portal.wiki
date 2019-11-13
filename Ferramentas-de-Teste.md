@@ -30,11 +30,7 @@ A **documentação completa** do Jest pode ser encontrado no seguinte link: http
 
 Para instalar o Jest, é necessário um dos dois gerenciados de pacotes mais populares da linguages JavaScript, `npm` ou `yarn`. Feita a instalação de um desses gerenciadores, basta rodar um dos comandos na pasta do projeto:
 
-`yarn add --dev jest`
-
-Ou
-
-`npm install --save-dev jest`
+`yarn add --dev jest` Ou `npm install --save-dev jest`
 
 ### Utilização
 
@@ -44,7 +40,7 @@ A sintaxe básica de um teste utilizando Jest é a seguinte:
   `código de teste`  
 });  
 
-Um exemplo básico de teste pode ser visto na imagem a seguir, onde a função da direita representa a função a ser testada e o da esquerda a função de teste em si.
+É importante ressaltar que o nome do teste deve conter uma afirmação imperativa, contendo o que exatamente se deseja obter com aquele teste. Um exemplo básico de teste pode ser visto na imagem a seguir, onde a função da direita representa a função a ser testada e o da esquerda a função de teste em si.
 
 [[https://github.com/ShakaWaka/QA-portal/blob/master/jest_test.png]]
 
@@ -82,9 +78,25 @@ A **documentação completa** do Mocha pode ser encontrado no seguinte link: htt
 
 Para instalar o Mocha, é necessário um dos dois gerenciados de pacotes mais populares da linguages JavaScript, `npm` ou `yarn`. Feita a instalação de um desses gerenciadores, basta rodar um dos comandos na pasta do projeto:
 
-`yarn add --dev mocha`
+`yarn add --dev mocha` Ou `npm install --save-dev mocha`
 
-Ou
+### Utilização
 
-`npm install --save-dev mocha`
+A sintaxe padrão de um teste utilizando Mocha é a seguinte:
+
+> it(`nome do teste`, () => {  
+  `código de teste`  
+}); 
+
+É importante ressaltar que o nome do teste deve conter uma afirmação imperativa, contendo o que exatamente se deseja obter com aquele teste. Um exemplo básico de teste pode ser visto na imagem a seguir:
+
+[[https://github.com/ShakaWaka/QA-portal/blob/master/mocha_test.png]]
+
+Assim como no Jest, os testes utilizam-se de assertivas. Porém, no Mocha, não existe uma biblioteca padrão, ou seja, várias podem ser utilizadas de acordo com a preferências. Algumas das mais populares são:
+
+* [should.js](https://github.com/shouldjs/should.js)
+* [expect.js](https://github.com/Automattic/expect.js)
+* [chai](https://www.chaijs.com/)
+* [better-assert](https://github.com/tj/better-assert)
+* [unexpected](https://unexpected.js.org/)
 
