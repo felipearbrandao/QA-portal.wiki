@@ -14,6 +14,8 @@ As fases podem ser melhor visualizadas no diagrama a seguir:
 
 [[https://github.com/ShakaWaka/QA-portal/blob/master/phases_test.png]]
 
+As fases devem ser realizadas na ordem que foram exemplificadas no diagrama(primeiro realizar testes unitários e por último testes de aceitação). A ordem foi definida visando a melhor utilização de cada tipo de testes e a maior garantia de qualidade.
+
 ***
 ### Teste unitário
 
