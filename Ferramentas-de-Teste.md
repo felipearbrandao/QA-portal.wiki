@@ -77,6 +77,8 @@ expect(z).not.toBeUndefined();
 expect(z).not.toBeTruthy();  
 expect(z).toBeFalsy();  
 
+Caso seja necessária a utilização de [Mocks](https://devopedia.org/mock-testing) o Jest oferece uma vasta gama de opções, tanto para implementações, funções, retorno de valores. A documentação referente a Mocks pode ser encontrada em: https://jestjs.io/docs/en/mock-functions.
+
 ***
 ## Documentação de uso Mocha
 
