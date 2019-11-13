@@ -1,3 +1,9 @@
+### [Gitter](https://gitter.im/)
+
+### [Slack](https://slack.github.com/)
+
+### [Twitter](https://twitter.com/github)
+
 ## Comunidade e Discussão:
  * [Lista de e-mail](mail.qa-portal.com)
  * [IRC](irc.qa-portal.com)
