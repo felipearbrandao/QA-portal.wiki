@@ -12,4 +12,19 @@ O trabalho em uma iteração é dividido em quatro segmentos semanais:
 
 * Semana 2 e 3: trabalho normal de acordo com o plano de iteração
 
-* Semana 4: verificar se trabalho realizado está de acordo com padrões de qualidade, verificar testes de aceitação de acordo com plano de testes e no final publicar release.
+* Semana 4: verificar se trabalho realizado está de acordo com padrões de qualidade, verificar testes de aceitação de acordo com plano de testes e no final publicar a release internamente.
+
+## Trabalho semanal
+
+Consiste em executar itens de trabalho conforme dispostos no plano de iteração. Idealmente, todos os itens de trabalho devem ser finalizados até o final da semana 3, contudo dependendo de fatores que possam ser encontrados, esses itens podem ser adiados para o próximo marco ou voltarem para análise.
+
+TODO quali trab semanal
+
+TODO testes
+
+## Publicação da release
+
+Antes de publicar a release é preciso checar se tudo está de acordo. Para isso,
+deve ser usada uma checklist [(exemplo VS Code)](https://github.com/Microsoft/vscode/wiki/Running-the-Endgame) que defina os procedimentos a serem adotados na checagem.
+
+TODO testes
