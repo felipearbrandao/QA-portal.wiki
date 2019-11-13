@@ -2,6 +2,18 @@
 
 ## Testes para requisitos funcionais 
 
+## Fases de teste
+
+Os testes utilizados no sistema foram divididos em cinco fases:
+
+**Teste de fumaça**
+**Teste de fumaça**
+**Teste de fumaça**
+
+As fases podem ser melhor visualizadas no diagrama a seguir:
+
+[[https://github.com/ShakaWaka/QA-portal/blob/master/test_phases.png]]
+
 ### Teste de fumaça
 
 É o teste responsável por verificar que não existe nenhum tipo de defeito em alguma função critica ao funcionamento do sistema o que impossibilitaria que o time de teste testasse a aplicação em detalhes.
