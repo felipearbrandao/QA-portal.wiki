@@ -6,7 +6,7 @@ Caso tenha dúvida com algo e não encontre resposta na wiki, use os [canais de 
 
 ## Setup de Ambiente
 
-TODO
+Para o setup do ambiente siga o [tutorial](https://github.com/ShakaWaka/QA-portal/wiki/Setup-do-Ambiente) da wiki.
 
 ## O que fazer
 
