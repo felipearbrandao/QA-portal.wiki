@@ -1,0 +1,23 @@
+# Tipos de teste
+
+## Testes para requisitos funcionais 
+
+### Teste de fumaça
+
+É o teste responsável por verificar que não existe nenhum tipo de defeito em alguma função critica ao funcionamento do sistema o que impossibilitaria que o time de teste testasse a aplicação em detalhes.
+
+Caso seja verificado que alguma funcionalidade crítica esteja com problemas no estágio inicial de desenvolvimento, então a versão produzida pode ser rejeitada pelo time de teste e informar o ocorrido ao time desenvolvimento.
+
+### Teste de unidade
+
+Processo de testar individualmente um componente ou módulo de software. É geralmente feito pelo programador e não pelos testadores, visto que requer conhecimento detalhado do design interno do programa e de código. Para isolar os problemas que podem aparecer, cada caso de teste deve ser testado independentemente.
+
+### Teste de integração
+
+É o processo de teste de software no qual módulos ou componentes individuais do sistema são combinados e testados como um grupo. Esse tipo de teste é conduzido para avaliar a conformidade do sistema com o que foi especificado nos requisitos funcionais do plano de desenvolvimento. Geralmente ocorre após realizados os testes unitários e antes dos testes de aceitação. Um teste de integração tem como entrada módulos ou componentes que passaram por testes unitários, agrupa os mesmos em módulos maiores, e entrega como saída um sistema integrado pronto para ser testado.
+
+### Teste de aceitação
+
+É um teste realizado pelo cliente e verifica se o fluxo fim a fim do sistema está de acordo ou não com os requisitos de negócio e também se está de acordo com a necessidades do usuário final. O cliente só aceita o software quando todas as funcionalidades estão funcionando como esperado.
+
+É a ultima etapa no processo de teste, após o qual o software vai para produção.
