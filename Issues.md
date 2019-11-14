@@ -78,7 +78,4 @@ Issues devem ser marcadas com a label important se:
 
 ## Template
 
-O template de issue ajuda na padronização da criação de issues. Um bom template pode ser visto a seguir na [página de template]()
-
-
-
+O template de issue ajuda na padronização da criação de issues. Um bom template pode ser visto a seguir na [página de templates](https://github.com/ShakaWaka/QA-portal/wiki/Templates)
