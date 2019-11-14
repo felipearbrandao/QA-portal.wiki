@@ -18,7 +18,7 @@ O trabalho em uma iteração é dividido em quatro segmentos semanais:
 
 Consiste em executar itens de trabalho conforme dispostos no plano de iteração. Idealmente, todos os itens de trabalho devem ser finalizados até o final da semana 3, contudo dependendo de fatores que possam ser encontrados, esses itens podem ser adiados para o próximo marco ou voltarem para análise.
 
-TODO quali trab semanal
+Todo código desenvolvido deve estar devidamente documentado. Essa documentação será adicionada à documentação principal no processo de release, se tudo ocorrer bem.
 
 * **Metodologia dos testes**
 
