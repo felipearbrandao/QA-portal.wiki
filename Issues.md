@@ -11,16 +11,16 @@ busque os canais de comunicação apropriados.
 
 ## Antes de submeter uma Issue
 
-* Se a sua Issue for uma pergunta ou duvida, busque os canais de comunicao
+* Se a sua Issue for uma pergunta ou duvida, busque os canais de comunição
 apropriados ao inves de subemeter a Issue
 
-* Use a ferramenta de busca no Github para verificar se alguem ja submeteu
+* Use a ferramenta de busca no Github para verificar se alguém já submeteu
 algo parecido
 
-* Caso alguem ja tenha submetido a Issue, faca comentarios relevantes e adicione
-a sua opiniao, mas nao readicione a Issue como um comentario e/ou nova Issue.
+* Caso algém já tenha submetido a Issue, faça comentários relevantes e adicione
+a sua opinião, mas nao re-adicione a Issue como um comentário e/ou nova Issue.
 
-* Verifique os padroes para submeter Issues
+* Verifique os padrões para submeter Issues
 
 # Triagem de Issues
 
@@ -55,11 +55,11 @@ Issues podem ser fechadas por qualquer um desses motivos:
 |desc   |label   |
 |---|---|
 |Falta informação, dar tempo para retorno, se não retornar marcar como missing-info e fechar |needs-more-info   |
-|bug   |bug   |
-|feature   |feature-request   |
-|n decidido se bug ou feature|under-discussion|
-|relacionado aos processos|proceess|
-|relacionado a implementacao/arquitetura/tecnologia|engineering|
+|É um bug   |bug   |
+|É uma feature   |feature-request   |
+|Não decidido se bug ou feature|under-discussion|
+|Relacionado aos processos|proceess|
+|Relacionado a implementacao/arquitetura/tecnologia|engineering|
 
 ## Important Issues
 
