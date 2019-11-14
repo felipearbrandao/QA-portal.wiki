@@ -32,4 +32,4 @@ Com isso, para checar se há algo fora do padrão basta usar o comando:
 
 É requerido o desenvolvimento de testes para garantir o controle da qualidade no projeto. Verifique a página sobre [testes](https://github.com/ShakaWaka/QA-portal/wiki/Testes) para entender melhor os tipos de testes a serem realizados.
 
-As ferramentas para suporte aos testes são apresentadas na seção de [ferramentas](https://github.com/ShakaWaka/QA-portal/wiki/Ferramentas-de-Teste) da wiki
+As ferramentas para suporte aos testes são apresentadas na seção de [ferramentas de teste](https://github.com/ShakaWaka/QA-portal/wiki/Ferramentas-de-Teste) da wiki
