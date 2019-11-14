@@ -6,7 +6,7 @@ O projeto é desenvolvido no framework React Native, tendo como alvo a plataform
 
 Todo o código desenvolvido no projeto deve seguir o padrão de javascript do AirBnB, que pode ser encontrado em:
 
-https://github.com/airbnb/javascript
+* https://github.com/airbnb/javascript
 
 Uma vantagem do uso dos padrões do AirBnB para projetos em React Native é que ele também dá padrões de
 React e CSS dentro de Javascript, que são essenciais para React Native. Esses padrões podem ser encontrados abaixo:
