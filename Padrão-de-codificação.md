@@ -2,11 +2,19 @@
 
 O projeto é desenvolvido no framework React Native, tendo como alvo a plataforma Android. Mais informações sobre o que é necessário para rodar o projeto podem ser encontradas na página de [Setup de Ambiente](https://github.com/ShakaWaka/QA-portal/wiki/Setup-do-Ambiente).
 
-## Linter e guia de estilo
+## Padrão de código
 
 Todo o código desenvolvido no projeto deve seguir o padrão de javascript do AirBnB, que pode ser encontrado em:
 
 https://github.com/airbnb/javascript
+
+Uma vantagem do uso dos padrões do AirBnB para projetos em React Native é que ele também dá padrões de
+React e CSS dentro de Javascript, que são essenciais para React Native. Esses padrões podem ser encontrados abaixo:
+
+* https://github.com/airbnb/javascript/tree/master/react
+* https://github.com/airbnb/javascript/tree/master/css-in-javascript
+
+## Linter
 
 De modo a garantir que os padrões de estilo estejam sendo seguidos, recomenda-se o uso de um linter. Especificamente, recomendamos o [ESLint](https://eslint.org/). 
 
