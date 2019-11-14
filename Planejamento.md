@@ -1,8 +1,7 @@
 ## Plano de desenvolvimento
 
 O projeto possui um Roadmap [(exemplo VS Code)](https://github.com/microsoft/vscode/wiki/Roadmap)
-revisado semestralmente que descreve em alto nível tópicos e temas importantes a serem trabalhados
-nos próximos 6 meses.
+revisado semestralmente e acordado com os stakeholders que descreve em alto nível tópicos e temas importantes a serem trabalhados nos próximos 6 meses.
 
 Os itens do Roadmap são trabalhados em iterações mensais, desenvolvendo marcos
 do projeto. O planejamento do trabalho durante uma iteração é descrito
@@ -26,4 +25,8 @@ descrevendo como o processo de release ocorreu e o que aconteceu
 durante o processo. Para isso, pode ser usada a checklist de verificação
 da última semana ([exemplo VS Code](https://github.com/microsoft/vscode/issues/83503), [exemplo checklist](https://github.com/Microsoft/vscode/wiki/Running-the-Endgame)).
 
-TODO foco em qualidade
+## Release
+
+O foco da última semana consiste no processo de release, o que inclui verificar se o trabalho realizada está dentro dos padrões de qualidade propostos para o projeto.
+
+Para isso uma checklist deve ser desenvolvida detalhando os procedimentos adotados na checagem [(exemplo VS Code)](https://github.com/Microsoft/vscode/wiki/Running-the-Endgame). Essa checklist deve funcionar também como plano de garantia de qualidade, listando revisões e testes que serão realizadas e quem é responsável por realizá-las e o que deve ser verificado e validado no projeto para que as metas de qualidade sejam cumpridas.
