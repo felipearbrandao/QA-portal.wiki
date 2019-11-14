@@ -9,6 +9,6 @@
  * [IRC](https://pt.m.wikipedia.org/wiki/Internet_Relay_Chat)
  * [Fórum de discussão](http://www.sqaforums.com/forums/forum.php?X-ANT-WAF-Attempt=1)
 ## Desenvolvimento e Contribuição:
- * [Dev & Contrib.](devcontribute.qa-portal.com)
+ * [Dev & Contrib.](https://github.com/ShakaWaka/QA-portal/wiki/Lista-de-Email)
 ## Ajuda e Suporte:
- * [Help & Support](helpforum.qa-portal.com)
+ * [Help & Support](https://github.com/ShakaWaka/QA-portal/wiki/Ajuda-e-Suporte)
