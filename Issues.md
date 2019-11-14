@@ -76,3 +76,9 @@ Issues devem ser marcadas com a label important se:
 * Problemas criticos de seguranca e performance
 * Problemas de UI que tornam algo inutilizavel
 
+## Template
+
+O template de issue ajuda na padronização da criação de issues. Um bom template pode ser visto a seguir na [página de template]()
+
+
+
