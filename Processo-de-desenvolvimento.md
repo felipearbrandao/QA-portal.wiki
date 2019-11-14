@@ -36,6 +36,10 @@ O código desenvolvido deve estar de acordo com os padrões de Javascript do Air
 
 > https://github.com/airbnb/javascript/tree/master/css-in-javascript
 
+* **Canais de comunicação**
+
+Use os [canais de comunicação](https://github.com/ShakaWaka/QA-portal/wiki/Comunica%C3%A7%C3%A3o) para discutir o desenvolvimento do projeto e se manter a par do que acontece na iteração atual.
+
 ## Publicação da release
 
 Antes de publicar a release é preciso checar se tudo está de acordo. Para isso,
