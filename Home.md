@@ -1,1 +1,3 @@
 Bem-vindo ao Portal de Garantia da Qualidade!
+
+Foi escolhido o GitHub pois aqui é possível versionar o código, criar a wiki do projeto, reportar e gerenciar issues (bugs ou melhorias) e ainda mais recentemente definir workflows de teste. Além disso, com o uso de extensões, é possível até integrar à interface um quadro kanban para gerência ágil do desenvolvimento, produzindo gráficos de Burndown e Velocity.
