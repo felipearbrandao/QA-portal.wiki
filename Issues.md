@@ -22,12 +22,6 @@ a sua opiniao, mas nao readicione a Issue como um comentario e/ou nova Issue.
 
 * Verifique os padroes para submeter Issues
 
-* TODO Padrao de issue
-
-* TODO Issue fora de escopo, escrever que quem submeteu tem que melhorar request tipo:
-We therefore close feature requests we cannot address with out-of-scope while we assign feature requests we don't plan to address but want to give you time to weigh in to the Backlog Candidates milestone.
-If you feel your feature request deserves to stay open, improve your use case and ping us or gather more up-votes.
-
 # Triagem de Issues
 
 O processo de triagem de Issues submetidas pela comunidade
@@ -60,7 +54,7 @@ Issues podem ser fechadas por qualquer um desses motivos:
 
 |desc   |label   |
 |---|---|
-|not possible to assign a type label due to missing information |needs-more-info   |
+|Falta informação, dar tempo para retorno, se não retornar marcar como missing-info e fechar |needs-more-info   |
 |bug   |bug   |
 |feature   |feature-request   |
 |n decidido se bug ou feature|under-discussion|
