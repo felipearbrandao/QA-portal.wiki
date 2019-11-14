@@ -7,7 +7,7 @@
 ## Comunidade e Discussão:
  * [Listas de e-mail](https://github.com/ShakaWaka/QA-portal/wiki/Lista-de-Email)
  * [IRC](https://pt.m.wikipedia.org/wiki/Internet_Relay_Chat)
- * [Fórum de discussão](discussforum.qa-portal.com)
+ * [Fórum de discussão](http://www.sqaforums.com/forums/forum.php?X-ANT-WAF-Attempt=1)
 ## Desenvolvimento e Contribuição:
  * [Dev & Contrib.](devcontribute.qa-portal.com)
 ## Ajuda e Suporte:
