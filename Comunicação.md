@@ -5,7 +5,7 @@
 ### [Twitter](https://twitter.com/github)
 
 ## Comunidade e Discussão:
- * [Lista de e-mail](mail.qa-portal.com)
+ * [Lista de e-mail](https://github.com/ShakaWaka/QA-portal/wiki/Lista-de-Email)
  * [IRC](irc.qa-portal.com)
  * [Fórum de discussão](discussforum.qa-portal.com)
 ## Desenvolvimento e Contribuição:
