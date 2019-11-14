@@ -29,4 +29,4 @@ da última semana ([exemplo VS Code](https://github.com/microsoft/vscode/issues/
 
 O foco da última semana consiste no processo de release, o que inclui verificar se o trabalho realizada está dentro dos padrões de qualidade propostos para o projeto.
 
-Para isso uma checklist deve ser desenvolvida detalhando os procedimentos adotados na checagem [(exemplo VS Code)](https://github.com/Microsoft/vscode/wiki/Running-the-Endgame). Essa checklist deve funcionar também como plano de garantia de qualidade, listando revisões e testes que serão realizadas e quem é responsável por realizá-las e o que deve ser verificado e validado no projeto para que as metas de qualidade sejam cumpridas.
+Para isso uma checklist deve ser desenvolvida detalhando os procedimentos adotados na checagem [(exemplo VS Code)](https://github.com/Microsoft/vscode/wiki/Running-the-Endgame). Essa checklist deve funcionar também como plano de garantia de qualidade, descrevendo como o plano de testes será implantado na verificação, listando revisões que serão realizadas e quem é responsável por realizá-las e o que deve ser verificado e validado no projeto para que as metas de qualidade sejam cumpridas.
