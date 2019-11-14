@@ -30,9 +30,9 @@ Para desenvolvimento dos testes, será utilizada a metodologia de `Desenvolvimen
 
 O código desenvolvido deve estar de acordo com os padrões de Javascript do AirBnB, conforme página descrito na [padrões](https://github.com/ShakaWaka/QA-portal/wiki/Padr%C3%A3o-de-codifica%C3%A7%C3%A3o). Esses padrões podem ser verificados em:
 
-    https://github.com/airbnb/javascript
-    https://github.com/airbnb/javascript/tree/master/react
-    https://github.com/airbnb/javascript/tree/master/css-in-javascript
+https://github.com/airbnb/javascript
+https://github.com/airbnb/javascript/tree/master/react
+https://github.com/airbnb/javascript/tree/master/css-in-javascript
 
 ## Publicação da release
 
