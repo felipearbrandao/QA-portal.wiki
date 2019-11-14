@@ -6,7 +6,7 @@
 
 ## Comunidade e Discussão:
  * [Listas de e-mail](https://github.com/ShakaWaka/QA-portal/wiki/Lista-de-Email)
- * [IRC](irc.qa-portal.com)
+ * [IRC](https://pt.m.wikipedia.org/wiki/Internet_Relay_Chat)
  * [Fórum de discussão](discussforum.qa-portal.com)
 ## Desenvolvimento e Contribuição:
  * [Dev & Contrib.](devcontribute.qa-portal.com)
